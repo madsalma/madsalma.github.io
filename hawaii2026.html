@@ -38,9 +38,23 @@
   .ws-btn:hover { background: #4A91C3; }
   .ws-updates li { margin-bottom: 6px; }
   .ws-updates .date { color: #C60; font-weight: bold; }
-  .ws-sched { border-collapse: collapse; margin: 2px 0 14px; font-size: 1.2em; }
+  .ws-sched { width: 100%; border-collapse: collapse; margin: 2px 0 14px; font-size: 1.2em; }
   .ws-sched td { padding: 6px 16px 6px 0; vertical-align: top; border-bottom: 1px dashed #DDD; }
   .ws-sched td.t { color: #128A05; font-weight: bold; white-space: nowrap; }
+  .ws-sched tr.sess td { padding-top: 14px; border-bottom: none; }
+  .ws-sched tr.sess .lbl {
+    display: block; font-size: 0.8em; letter-spacing: 0.06em; text-transform: uppercase;
+    color: #007155; font-weight: bold;
+  }
+  .ws-sched tr.talk td { padding-top: 3px; padding-bottom: 7px; }
+  .ws-sched tr.talk td.t { color: #777; font-weight: normal; text-align: right; }
+  .ws-sched tr.talk i { color: #555; }
+  .ws-sched tr.brk td { color: #C60; font-style: italic; }
+  .ws-sched tr.panel td:last-child { background: #F7F1E6; padding-left: 10px; }
+  .content h2.ws-sub { font-size: 1.25em; margin: 10px 0 2px; }
+  @media (max-width: 600px) {
+    .ws-sched td.t { white-space: normal; width: 24%; padding-right: 10px; }
+  }
   .ws-grid {
     display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
     gap: 18px 14px; margin: 10px 0 20px;
@@ -99,11 +113,13 @@
 				<p>A full-day workshop organized by the IEEE Control Systems Society Technical Committee on Energy Systems (TC-ES) with support from the IEEE Power &amp; Energy Society (PES) Hawaiʻi Section Chapter, held at the University of Hawaiʻi at Mānoa the day before IEEE CDC 2026.</p>
 				<table class="ws-facts">
 					<tr><td class="k">Date</td><td>Monday, December 14, 2026</td></tr>
-					<tr><td class="k">Time</td><td>8:00 am to 6:00 pm</td></tr>
-					<tr><td class="k">Venue</td><td>University of Hawaiʻi at Mānoa (campus), Honolulu, Oʻahu</td></tr>
+					<tr><td class="k">Time</td><td>8:00 am to 6:00 pm (site tour in the morning, technical program from 1:00 pm)</td></tr>
+					<tr><td class="k">Bus</td><td>Departs 8:00 am from the Grand Islander bus depot, Hilton Hawaiian Village Waikiki Beach Resort</td></tr>
+					<tr><td class="k">Venue</td><td>Holmes Hall, Room 244, University of Hawaiʻi at Mānoa, 2540 Dole Street, Honolulu, Oʻahu</td></tr>
 					<tr><td class="k">Conference</td><td>Adjacent to <a href="https://cdc2026.ieeecss.org/">IEEE CDC 2026</a> (December 15 to 18, Hilton Hawaiian Village)</td></tr>
 					<tr><td class="k">Registration</td><td>No registration fee</td></tr>
 				</table>
+				<a class="ws-btn" href="hawaii2026/TC-ES_Workshop_Technical_Program.pdf">Technical program (PDF)</a>
 				<a class="ws-btn" href="hawaii2026/TC-ES_Hawaii_Workshop_2026.pdf">Download the flyer (PDF)</a>
 				<a class="ws-btn" href="mailto:dgreen2@hawaii.edu,jlmath@umich.edu?subject=TC-ES%20Hawaii%20Workshop%202026">Email the organizers</a>
 			</div>
@@ -111,6 +127,9 @@
 			<h1>Updates</h1>
 			<!-- To post an update, copy one <li> line below, change the date and text, and keep the newest update at the top. -->
 			<ul class="ws-updates">
+				<li><span class="date">December 2026.</span> The technical program is set, with three technical sessions and a keynote panel on Hawaiʻi’s energy transition, policy, and planning in Holmes Hall 244 at UH Mānoa. The full program appears in the Schedule below and is also available as a <a href="hawaii2026/TC-ES_Workshop_Technical_Program.pdf">PDF</a>.</li>
+				<li><span class="date">December 2026.</span> The bus leaves the Hilton Hawaiian Village at 8:00 am from the Grand Islander bus depot, and the bus returns participants to the UH Mānoa campus at about 12:30 pm for a catered lunch before the afternoon talks.</li>
+				<li><span class="date">December 2026.</span> Ahmad F. Taha (Vanderbilt University) and Cameron Black (Hawaiʻi State Energy Office) have joined the speaker list.</li>
 				<li><span class="date">October 2026.</span> The IEEE PES Hawaiʻi Section Chapter is supporting the workshop, which brings members of the IEEE Control Systems Society and the IEEE Power &amp; Energy Society together on shared problems in grid control and optimization.</li>
 				<li><span class="date">October 2026.</span> The workshop offers group bus transportation from the CDC hotel to the Kapolei Energy Storage tour and then to UH Mānoa for the afternoon talks.</li>
 				<li><span class="date">October 2026.</span> All eleven speakers are confirmed, and the workshop flyer is available as a PDF for sharing with colleagues and students.</li>
@@ -122,16 +141,44 @@
 			<p>Members of both the IEEE Control Systems Society (CSS) and the IEEE Power &amp; Energy Society (PES) take part in the workshop, with TC-ES organizing the technical program and the IEEE PES Hawaiʻi Section Chapter supporting the event. Researchers in the CSS community develop the control and optimization methods that modern grids need, and engineers in the PES community bring deep knowledge of how power systems are planned and operated, so a joint workshop gives members of both societies a setting to work together on shared problems.</p>
 
 			<h1>Schedule</h1>
+			<h2 class="ws-sub">Morning: Kapolei Energy Storage tour</h2>
 			<table class="ws-sched">
-				<tr><td class="t">8:00 am to 1:00 pm</td><td><b>Kapolei Energy Storage tour and networking.</b> Group buses take participants from the CDC hotel, the Hilton Hawaiian Village in Honolulu, to Kapolei Energy Storage on the western side of Oʻahu for a guided tour and networking.</td></tr>
-				<tr><td class="t">1:00 pm to 6:00 pm</td><td><b>Technical talks at UH Mānoa.</b> Buses continue from Kapolei to UH Mānoa for invited talks from universities, Hawaiian Electric, and the State of Hawaiʻi.</td></tr>
+				<tr><td class="t">8:00 am</td><td><b>Bus departs the CDC hotel.</b> The bus leaves from the Grand Islander bus depot at the Hilton Hawaiian Village Waikiki Beach Resort, which is the only pick-up location at the hotel.</td></tr>
+				<tr><td class="t">Morning</td><td><b>Guided tour and networking at Kapolei Energy Storage.</b> The bus drives all the way to the meeting point at the site on the western side of Oʻahu.</td></tr>
+				<tr><td class="t">12:30 pm</td><td><b>Arrival at UH Mānoa and catered lunch.</b> The bus returns participants to the UH Mānoa campus at about 12:30 pm, and a catered lunch runs from 12:30 pm to 1:00 pm.</td></tr>
 			</table>
-			<!-- When the talk order is set, add one table row per talk inside the table above, for example:
-			<tr><td class="t">1:15 pm</td><td><b>Speaker Name</b>, Talk title</td></tr>
-			-->
+
+			<h2 class="ws-sub">Afternoon: technical program in Holmes Hall 244</h2>
+			<!-- Row classes: "sess" starts a session or panel, "talk" is one talk inside a session, "brk" is a break, and "panel" shades the keynote panel. -->
+			<table class="ws-sched">
+				<tr class="sess"><td class="t">1:00 pm to 1:10 pm</td><td><b>Welcome and opening remarks</b></td></tr>
+
+				<tr class="sess"><td class="t">1:10 pm to 2:10 pm</td><td><span class="lbl">Session 1</span><b>Grid-Forming Inverters and Dynamic Grid Services</b></td></tr>
+				<tr class="talk"><td class="t">1:10 pm</td><td><b>Patricia Hidalgo-Gonzalez</b>, UC San Diego<br/><i>A Generalized State-Space Framework to Analytically Derive Small-Signal Models for Inverter-Dominated Power Dynamics</i></td></tr>
+				<tr class="talk"><td class="t">1:30 pm</td><td><b>Ahmad F. Taha</b>, Vanderbilt University<br/><i>Black Swans or Gray Rhinos? The Mathematics of the Iberian Blackout</i></td></tr>
+				<tr class="talk"><td class="t">1:50 pm</td><td><b>Verena Häberle</b>, ETH Zürich<br/><i>Next Generation Grid Codes for Dynamic Ancillary Services Provision</i></td></tr>
+
+				<tr class="brk"><td class="t">2:10 pm to 2:30 pm</td><td>Coffee and networking</td></tr>
+
+				<tr class="sess panel"><td class="t">2:30 pm to 3:20 pm</td><td><span class="lbl">Keynote panel</span><b>Hawaiʻi’s Energy Transition, Policy and Planning</b><br/>Cameron Black, Hawaiʻi State Energy Office, and Ken Aramaki, Hawaiian Electric</td></tr>
+
+				<tr class="brk"><td class="t">3:20 pm to 3:40 pm</td><td>Coffee and networking</td></tr>
+
+				<tr class="sess"><td class="t">3:40 pm to 4:40 pm</td><td><span class="lbl">Session 2</span><b>Grid-Aware Coordination of Distributed Energy Resources</b></td></tr>
+				<tr class="talk"><td class="t">3:40 pm</td><td><b>Siva Seetharaman</b>, Purdue University<br/><i>Grid-Aware Demand Response from Flexible Distributed Energy Resources</i></td></tr>
+				<tr class="talk"><td class="t">4:00 pm</td><td><b>Johanna Vorwerk</b>, Technical University of Denmark (DTU)<br/><i>Distributed Energy Resources: From Local Actions to System-Level Consequences</i></td></tr>
+				<tr class="talk"><td class="t">4:20 pm</td><td><b>Sorin Olaru</b>, CentraleSupélec<br/><i>Decentralized Voltage Control in Subtransmission Networks</i></td></tr>
+
+				<tr class="brk"><td class="t">4:40 pm to 4:55 pm</td><td>Coffee and networking</td></tr>
+
+				<tr class="sess"><td class="t">4:55 pm to 5:55 pm</td><td><span class="lbl">Session 3</span><b>Flexible Demand and Market Participation</b></td></tr>
+				<tr class="talk"><td class="t">4:55 pm</td><td><b>Daisy Green</b>, University of Hawaiʻi at Mānoa<br/><i>Thermal Control of Multi-Zone Buildings</i></td></tr>
+				<tr class="talk"><td class="t">5:15 pm</td><td><b>Vladimir Dvorkin</b>, University of Michigan<br/><i>GPU-to-Grid: Online Feedback Optimization for Grid-Aware AI Compute</i></td></tr>
+				<tr class="talk"><td class="t">5:35 pm</td><td><b>Bai Cui</b>, Iowa State University<br/><i>Optimal Market Participation Strategy of Virtual Power Plants</i></td></tr>
+			</table>
 
 			<h1>Program</h1>
-			<p>The program spans the following topics, alongside operational perspectives from Hawaiian Electric.</p>
+			<p>The program spans the following topics, and a keynote panel with speakers from the Hawaiʻi State Energy Office and Hawaiian Electric covers Hawaiʻi’s energy transition, policy, and planning.</p>
 			<ul>
 				<li>Grid-forming and inverter-based resource control</li>
 				<li>Next-generation grid codes and ancillary services</li>
@@ -144,24 +191,26 @@
 			<h1>Confirmed Speakers</h1>
 			<div class="ws-grid">
 				<div class="ws-sp"><img src="hawaii2026/photos/aramaki.jpg" alt="Ken Aramaki"><span class="n">Ken Aramaki</span><span class="a">Director, Integrated Grid Planning, Hawaiian Electric</span></div>
-				<div class="ws-sp"><img src="hawaii2026/photos/glick.jpg" alt="Mark Glick"><span class="n">Mark Glick</span><span class="a">Chief Energy Officer, State of Hawaiʻi</span></div>
+				<div class="ws-sp"><img src="hawaii2026/photos/black.jpg" alt="Cameron Black"><a class="n" href="https://energy.hawaii.gov/who-we-are/">Cameron Black</a><span class="a">Jobs and Outreach Branch Manager, Hawaiʻi State Energy Office</span></div>
 				<div class="ws-sp"><img src="hawaii2026/photos/green.jpg" alt="Daisy Green"><a class="n" href="https://ee.hawaii.edu/faculty/profile?usr=127">Daisy Green</a><span class="a">University of Hawaiʻi at Mānoa</span></div>
 				<div class="ws-sp"><img src="hawaii2026/photos/cui.jpg" alt="Bai Cui"><a class="n" href="https://www.engineering.iastate.edu/people/profile/baicui/">Bai Cui</a><span class="a">Iowa State University</span></div>
-				<div class="ws-sp"><img src="hawaii2026/photos/dhople.jpg" alt="Sairaj Dhople"><a class="n" href="https://cse.umn.edu/ece/sairaj-dhople">Sairaj Dhople</a><span class="a">University of Minnesota</span></div>
 				<div class="ws-sp"><img src="hawaii2026/photos/dvorkin.jpg" alt="Vladimir Dvorkin"><a class="n" href="https://web.eecs.umich.edu/~dvorkin/">Vladimir Dvorkin</a><span class="a">University of Michigan, Ann Arbor</span></div>
 				<div class="ws-sp"><img src="hawaii2026/photos/haeberle.jpg" alt="Verena Häberle"><a class="n" href="https://sites.google.com/view/verenahaeberle/home">Verena Häberle</a><span class="a">ETH Zürich</span></div>
 				<div class="ws-sp"><img src="hawaii2026/photos/hidalgo.jpg" alt="Patricia Hidalgo-Gonzalez"><a class="n" href="https://mae.ucsd.edu/faculty/patricia-hidalgo-gonzalez">Patricia Hidalgo-Gonzalez</a><span class="a">University of California, San Diego</span></div>
 				<div class="ws-sp"><img src="hawaii2026/photos/olaru.jpg" alt="Sorin Olaru"><a class="n" href="https://l2s.centralesupelec.fr/u/olaru-sorin/">Sorin Olaru</a><span class="a">CentraleSupélec</span></div>
 				<div class="ws-sp"><img src="hawaii2026/photos/seetharaman.jpg" alt="Siva Seetharaman"><a class="n" href="https://engineering.purdue.edu/Engr/People/NewFaculty/New_Faculty_2022/Seetharaman.html">Siva Seetharaman</a><span class="a">Purdue University</span></div>
+				<div class="ws-sp"><img src="hawaii2026/photos/taha.jpg" alt="Ahmad F. Taha"><a class="n" href="https://lab.vanderbilt.edu/taha/">Ahmad F. Taha</a><span class="a">Vanderbilt University</span></div>
 				<div class="ws-sp"><img src="hawaii2026/photos/vorwerk.jpg" alt="Johanna Vorwerk"><a class="n" href="https://orbit.dtu.dk/en/persons/johanna-vorwerk/">Johanna Vorwerk</a><span class="a">Technical University of Denmark (DTU)</span></div>
 			</div>
 
 			<h1>Site Tour</h1>
-			<p>The day starts with a tour of the <a href="https://www.kapoleienergystorage.com/">Kapolei Energy Storage</a> facility, a 185 MW / 565 MWh grid-forming battery plant on the western side of Oʻahu that took over grid services from the nearby AES coal plant after the coal plant closed in 2022. Group buses will leave the CDC hotel, the Hilton Hawaiian Village in Honolulu, in the morning for a guided tour and networking at Kapolei, and the buses will then bring participants to UH Mānoa for the afternoon talks.</p>
+			<p>The day starts with a tour of the <a href="https://www.kapoleienergystorage.com/">Kapolei Energy Storage</a> facility, a 185 MW / 565 MWh grid-forming battery plant on the western side of Oʻahu that took over grid services from the nearby AES coal plant after the coal plant closed in 2022. The bus leaves the Grand Islander bus depot at the Hilton Hawaiian Village at 8:00 am and drives all the way to the meeting point at Kapolei for a guided tour and networking, and the bus then returns participants to the UH Mānoa campus at about 12:30 pm for lunch and the afternoon talks.</p>
 
 			<h1>Logistics</h1>
 			<ul>
-				<li>The workshop offers group bus transportation from the CDC hotel (Hilton Hawaiian Village, Honolulu, Hawaiʻi, USA) to Kapolei Energy Storage for the guided tour and networking, and then from Kapolei to UH Mānoa for the talks.</li>
+				<li>The bus leaves at 8:00 am from the Grand Islander bus depot at the Hilton Hawaiian Village Waikiki Beach Resort, which is the only designated pick-up location at the hotel.</li>
+				<li>The bus travels from the hotel to Kapolei Energy Storage for the guided tour and networking, and the bus then returns participants to the UH Mānoa campus at about 12:30 pm.</li>
+				<li>A catered lunch runs from 12:30 pm to 1:00 pm, and the afternoon talks start at 1:00 pm in Holmes Hall, Room 244, 2540 Dole Street, Honolulu, HI 96822.</li>
 				<li>The University of Hawaiʻi at Mānoa is a short drive (about 15 minutes) or a long walk (about 50 minutes) from the Hilton Hawaiian Village Waikiki Beach Resort, where CDC is being held.</li>
 				<li>The workshop is a separate event from CDC.</li>
 				<li>There is no registration fee.</li>
@@ -190,7 +239,7 @@
 
 </div>
 <div class="footer">
-Last updated October 2026.
+Last updated December 2026.
 </div>
 
 <script>
